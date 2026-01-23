@@ -22,7 +22,20 @@ Este repositório contém uma curadoria de livros e materiais educacionais focad
 
 ## 📚 Conteúdo
 
-### JavaScript
+### 📁 Estrutura de Pastas
+
+```
+Books/
+├── JavaScript/              # Livros sobre JavaScript
+├── Programacao/            # Fundamentos de programação
+├── Desenvolvimento-Web/    # Desenvolvimento web front-end
+├── Banco-de-Dados/         # SQL e bancos de dados
+├── Java/                   # Programação em Java
+├── Outros/                 # Tecnologia em geral
+└── Literatura/             # Ficção e literatura
+```
+
+### JavaScript 📘
 
 - **Cangaceiro JavaScript - Uma Aventura no Sertão da Programação**
   - Introdução moderna ao JavaScript com abordagem didática
@@ -33,7 +46,7 @@ Este repositório contém uma curadoria de livros e materiais educacionais focad
 - **Algoritmos em JavaScript**
   - Estruturas de dados e algoritmos implementados em JavaScript
 
-### Programação
+### Programação 💻
 
 - **K19 K01 - Lógica de Programação**
   - Fundamentos de lógica e algoritmos
@@ -41,29 +54,31 @@ Este repositório contém uma curadoria de livros e materiais educacionais focad
 - **AlgaWorks - Programação para Iniciantes v1.1**
   - Curso completo de introdução à programação
 
-### Desenvolvimento Web
+### Desenvolvimento Web 🌐
 
 - **K19 K02 - Desenvolvimento Web com HTML, CSS e JavaScript**
   - Fundamentos de desenvolvimento web front-end
 
-### Banco de Dados
+### Banco de Dados 🗄️
 
 - **K19 K03 - SQL e Modelo Relacional**
   - Linguagem SQL e design de bancos de dados relacionais
 
-### Java
+### Java ☕
 
 - **K19 K11 - Orientação a Objetos em Java**
   - Programação orientada a objetos com Java
 
-### Outros
+### Outros 📖
 
 - **Guia Conhecimento em TI**
   - Guia abrangente sobre tecnologia da informação
   
 - **Os Robôs Vão Roubar Seu Trabalho** - Federico Pistono
   - Reflexão sobre automação e o futuro do trabalho
-  
+
+### Literatura 📚
+
 - **O Último Desejo - Saga do Bruxo** - Andrzej Sapkowski
   - Literatura fantasia (primeiro livro da saga The Witcher)
 
